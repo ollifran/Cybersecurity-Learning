@@ -23,7 +23,7 @@ There are several suspicious elements in this incident:
 `-w hidden` → Executes PowerShell with the window hidden.
 
 `-EncodedCommand` → Indicates that the command is encoded using Base64.
-### This code is clearly suspicious and should be investigated
+### This code is clearly suspicious and should be investigated!
 
 ## Conclusion:
 

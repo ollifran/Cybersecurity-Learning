@@ -49,4 +49,4 @@ LOG EXAMPLE:
 
 `Result > SUCCESS`
 
-**All the evidence will be recorded through Accounting. NO LOGS NO CRIME**
+**All the evidence will be recorded through Accounting. NO LOGS NO CRIME!**

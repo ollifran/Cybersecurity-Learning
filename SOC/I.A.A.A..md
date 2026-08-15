@@ -39,10 +39,14 @@ Everything you do on a system generates `LOGS`, and these logs record what you d
 
 LOG EXAMPLE:
 
-`User > Frank
-Time > 10:30
-Action > Delete
-File > server/database.db
-Result > SUCCESS`
+`User > Frank`
+
+`Time > 10:30`
+
+`Action > Delete`
+
+`File > server/database.db`
+
+`Result > SUCCESS`
 
 All the evidence will be recorded through Accounting.

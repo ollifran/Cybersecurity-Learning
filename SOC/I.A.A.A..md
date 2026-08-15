@@ -37,14 +37,12 @@ Everything you do on a system generates `LOGS`, and these logs record what you d
 
 ##### If a user deletes a single file, `Accounting` will show who did it.
 
+LOG EXAMPLE:
+
 `User > Frank
-
 Time > 10:30
-
 Action > Delete
-
 File > server/database.db
-
 Result > SUCCESS`
 
 All the evidence will be recorded through Accounting.

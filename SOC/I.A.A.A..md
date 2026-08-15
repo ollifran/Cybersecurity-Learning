@@ -7,13 +7,16 @@
 The first part is basically about system access. You should show who you are.
 
 `NAME` > Who are you?
+
 `PASSWORD` > Now prove it.
 
 The password can be stolen, and that's why Multifactor Authentication is so important.
 
 #### Multifactor Authentication:
 `TOKEN` > Something you have
+
 `SMS` > Something you have
+
 `BIOMETRICS` > Something you are (unique)
 
 ### Authorization > What are you allowed to do?
@@ -32,7 +35,7 @@ The principle of least privilege limits unauthorized access and also helps prote
 
 Everything you do on a system generates `LOGS`, and these logs record what you did.
 
-#####If a user deletes a single file, `Accounting` will show who did it.
+##### If a user deletes a single file, `Accounting` will show who did it.
 
 User > Frank
 Time > 10:30

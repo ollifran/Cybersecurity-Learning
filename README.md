@@ -1,2 +1,2 @@
-# Cybersecurity-Learning
-Hello, I am Frank Oliveira and I am using this space to insert my notes while I am studying.
+### Cybersecurity-Learning
+Hello, I'm Frank and I'm using this space to document my notes while studying.

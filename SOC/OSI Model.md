@@ -1,7 +1,7 @@
 # OSI > Open Systems Interconnection
 
-	The OSI Model was created to provide a framework for how diverse computer systems using different technologies can talk to each other.
-	OSI is a framework used for networking and is divided in 7 layers. There's another framework called TCP/IP but the OSI Framework is more commonly used.
+The OSI Model was created to provide a framework for how diverse computer systems using different technologies can talk to each other.
+OSI is a framework used for networking and is divided in 7 layers. There's another framework called TCP/IP but the OSI Framework is more commonly used.
 
 ## Please Do Not Throw Sausage Pizza Away
 

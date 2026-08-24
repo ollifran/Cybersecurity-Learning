@@ -31,12 +31,15 @@ Let's sum
 192 = 128 + 64
 
 We used here the first two numbers of the sequel so we need to turn these numbers ON.
+
 128 64 32 16 8 4 2 1
+
   1  1  0  0 0 0 0 0
 
 For the first octet 192 > 11000000
 
 Second octet 168:
+
 Let's do the same thing again
 
 128 64 32 16 8 4 2 1
@@ -49,17 +52,23 @@ For the second octet 168 > 10101000
 So we have until now
 
 192     .168     .0       .0
+
 11000000.10101000.00000000.00000000
 
 
 For the subnet mask
 255.    .255     .255     .0
+
 11111111.11111111.11111111.00000000
 
 1 AND 1 = 1
+
 1 AND 0 = 0
+
 0 AND 1 = 0
+
 0 AND 0 = 0
+
 
 If both bits are 1, the result is 1. Otherwise, the result is 0.
 

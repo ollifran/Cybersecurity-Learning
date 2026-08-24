@@ -40,9 +40,10 @@ For the first octet 192 > 11000000
 
 Second octet 168:
 
-Let's do the same thing again
+Let's do the same thing again:
 
 128 64 32 16 8 4 2 1
+
   1  0  1  0 1 0 0 0
 
 128 + 32 + 8 = 168
@@ -57,6 +58,7 @@ So we have until now
 
 
 For the subnet mask
+
 255.    .255     .255     .0
 
 11111111.11111111.11111111.00000000
